@@ -6,6 +6,7 @@ git clone https://github.com/doxxermamkin/TikTok-Dox
 It is recommended to use Python 3
 
 cd tt-dox.py
+
 python3 tt-dox.py
 
 CREATED FOR EDUCATIONAL PURPOSES!
